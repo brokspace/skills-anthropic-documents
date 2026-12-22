@@ -1,0 +1,16 @@
+{
+  "$schema": "https://raw.githubusercontent.com/brokspace/brok-sdk/main/shard.schema.json",
+  "name": "skills-anthropic-documents",
+  "version": "0.1.0",
+  "description": "Community import: the docx, pdf, pptx and xlsx skills from anthropics/skills, unmodified (Apache-2.0). Not affiliated with or endorsed by Anthropic",
+  "authors": [
+    "Anthropic, PBC (upstream authors)",
+    "Brokspace contributors (packaging)"
+  ],
+  "license": "Apache-2.0",
+  "repository": "https://github.com/brokspace/skills-anthropic-documents",
+  "brok": ">=0.37.0, <1.0.0",
+  "skills": [
+    "skills"
+  ]
+}
