@@ -36,7 +36,7 @@ Some skills call tools of their own (Python, Node, a CLI); each SKILL.md says wh
 | Copyright | Copyright 2026 Anthropic, PBC. |
 | Authors | The upstream authors and contributors of [anthropics/skills](https://github.com/anthropics/skills/graphs/contributors). All credit for the skills is theirs. |
 | Notices | [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md), copied verbatim from upstream |
-| Changes | None. The skill folders are byte-for-byte copies of the pinned commit (Apache-2.0 section 4(b)); `scripts/check.sh` fails if they drift. Brokspace adds only the packaging: `shard.json`, `UPSTREAM.json`, this README, `scripts/` and `.github/`, under the MIT license in [`LICENSE-BROKSPACE`](LICENSE-BROKSPACE). |
+| Changes | Modified by Brokspace (Apache-2.0 section 4(b)): the frontmatter `description` of `skills/docx/SKILL.md`, `skills/pdf/SKILL.md`, `skills/pptx/SKILL.md`, `skills/xlsx/SKILL.md` is shortened to brok's 400-character limit, keeping its meaning and trigger words; the exact diff is [`patches/0001-shorten-skill-descriptions.patch`](patches/0001-shorten-skill-descriptions.patch). Everything else in the skill folders is a byte-for-byte copy of the pinned commit; `scripts/check.sh` fails if they drift. Brokspace adds only the packaging: `shard.json`, `UPSTREAM.json`, this README, `scripts/` and `.github/`, under the MIT license in [`LICENSE-BROKSPACE`](LICENSE-BROKSPACE). |
 
 Names such as Anthropic, Claude, OpenAI, Codex, Google and Gemini are trademarks of their owners and are used here
 only to say where the skills come from.
